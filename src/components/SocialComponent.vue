@@ -31,7 +31,7 @@
     </a>
 
     <!-- Icona GitHub -->
-    <a id="github" aria-label="github" href="https://github.com/michelediss?tab=repositories" target="_blank" class="icon flex items-center px-8">
+    <a id="github" aria-label="github" href="https://github.com/eide-01?tab=repositories" target="_blank" class="icon flex items-center px-8">
       <svg xmlns="http://www.w3.org/2000/svg" 
       width="32" 
       height="32" 

@@ -98,7 +98,7 @@ export default {
         },
         {
           title: "The Logical Theme",
-          text: `<p>I'm author of The Logical Theme, <br>a sharp WordPress theme for devs. <br>Take a look on my <span><a class="underline underline-offset-8" href="https://github.com/michelediss/the-logical-theme" target="_blank"><strong>GitHub.</strong></a></span></p>`,
+          text: `<p>I'm author of The Logical Theme, <br>a sharp WordPress theme for devs. <br>Take a look on my <span><a class="underline underline-offset-8" href="https://github.com/eide-01/the-logical-theme" target="_blank"><strong>GitHub.</strong></a></span></p>`,
         },
         {
           title: "Let's play!",
